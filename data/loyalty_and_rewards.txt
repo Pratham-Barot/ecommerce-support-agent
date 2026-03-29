@@ -1,0 +1,54 @@
+```
+DOCUMENT TITLE: Loyalty Programme and Rewards Policy
+SOURCE: ShopEase Internal Policy Manual
+SECTION: Loyalty & Rewards
+VERSION: 2024-Q1
+
+1. EARNING POINTS
+- Standard: 1 point per ₹10 spent
+- ShopEase Premium: 2 points per ₹10 spent
+- Points earned on item value only (not shipping, taxes, wallet recharge)
+- Points credited 7 days after delivery
+- Forfeited if order is returned or cancelled
+
+2. POINT EXPIRY
+Points expire 12 months from earning date.
+30-day reminder email sent before expiry.
+Expired points cannot be reinstated.
+
+3. REDEEMING POINTS
+- 100 points = ₹10 discount
+- Minimum redemption: 100 points per order
+- Maximum redemption: 1,000 points (₹100) per order
+- Cannot be redeemed for cash or transferred
+
+4. SHOPEASE PREMIUM MEMBERSHIP
+Monthly: ₹99/month | Annual: ₹799/year
+Benefits:
+- 2x loyalty points
+- Free standard shipping on all orders
+- Early flash sale access (2 hours before general customers)
+- Priority customer support
+
+5. PREMIUM CANCELLATION
+Monthly: Cancel anytime; benefits last until billing cycle ends; no refund.
+Annual: Prorated refund for unused months (minimum 3 months must have passed).
+Benefits removed immediately on cancellation.
+
+6. TIER SYSTEM
+Bronze (default): 0–999 points/year
+Silver: 1,000–4,999 — 1.25x points, priority chat
+Gold: 5,000–14,999 — 1.5x points, free returns, early sale access
+Platinum: 15,000+ — 2x points, free express shipping, dedicated agent
+Tiers evaluated annually on April 1st.
+
+7. REFERRAL REWARDS
+₹100 wallet credit when referred friend's first order (above ₹999) is delivered.
+Referee gets ₹50 off first order.
+Maximum 20 referrals per account per year.
+
+8. BIRTHDAY BONUS
+₹150 ShopEase Wallet credit on birthday.
+Requires at least 2 purchases in past year.
+Valid for 15 days from birthday.
+```

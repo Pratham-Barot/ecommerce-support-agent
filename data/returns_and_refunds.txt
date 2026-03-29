@@ -1,0 +1,61 @@
+```
+DOCUMENT TITLE: Returns and Refunds Policy
+SOURCE: ShopEase Internal Policy Manual
+SECTION: Returns & Refunds
+VERSION: 2024-Q1
+
+1. GENERAL RETURN POLICY
+ShopEase offers a 30-day return window from the date of delivery for most items sold directly
+by ShopEase. Items must be unused, in original packaging, and accompanied by the original
+receipt or order confirmation email.
+
+2. ELIGIBLE ITEMS FOR RETURN
+- Electronics (unopened, in original sealed packaging)
+- Apparel and footwear (unworn, with tags attached)
+- Books and stationery
+- Home and kitchen appliances (unused)
+- Toys and games (unopened)
+
+3. NON-ELIGIBLE ITEMS (NO RETURN / NO REFUND)
+- Perishable goods (food items, beverages, fresh produce)
+- Hygiene products (undergarments, swimwear, personal care items once opened)
+- Final sale items (marked "Final Sale" or "Non-Returnable" at time of purchase)
+- Downloadable software or digital products once accessed
+- Customized or personalized items
+
+4. PARTIAL REFUND CONDITIONS
+A partial refund (up to 50%) may be issued when:
+- Item is returned in used condition but not damaged
+- Original packaging is missing but item is intact
+- Item is returned after 30 days but within 45 days (late return)
+
+5. FULL REFUND CONDITIONS
+A full refund is issued when:
+- The item arrived damaged or defective
+- The wrong item was delivered
+- The order was never delivered (confirmed lost by tracking)
+- Item returned within 30 days in original unused condition
+
+6. HOW TO INITIATE A RETURN
+1. Log in to ShopEase account
+2. Go to "My Orders" → Select the order → Click "Return Item"
+3. Select reason for return
+4. Print the prepaid return label
+5. Drop off at authorized courier within 7 days
+
+7. REFUND TIMELINE
+- Credit/Debit Card: 5-7 business days
+- ShopEase Wallet: 1-2 business days
+- Bank Transfer: 7-10 business days
+
+8. RETURN SHIPPING COSTS
+- ShopEase covers return shipping for damaged/defective/wrong items
+- Customer pays for all other standard returns
+- Free return shipping for ShopEase Premium members
+
+9. EXCHANGE POLICY
+ShopEase does not offer direct exchanges. Return the item and place a new order.
+
+10. REPEAT RETURN ABUSE
+Accounts with more than 10 returns in 6 months may be flagged and restricted.
+```

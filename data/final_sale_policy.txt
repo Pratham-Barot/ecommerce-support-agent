@@ -1,0 +1,47 @@
+```
+DOCUMENT TITLE: Final Sale and Non-Returnable Items Policy
+SOURCE: ShopEase Internal Policy Manual
+SECTION: Final Sale
+VERSION: 2024-Q1
+
+1. DEFINITION
+"Final Sale" = item explicitly marked non-returnable and non-refundable at purchase.
+Heavily discounted (50-80% off) in exchange for no-return condition.
+
+2. HOW IDENTIFIED
+- "Final Sale – Non-Returnable" badge on product listing
+- Red disclaimer text on product page and at checkout before payment
+
+3. CATEGORIES COMMONLY FINAL SALE
+- End-of-season clearance apparel
+- Last-unit electronics (open-box, display units)
+- Discontinued products
+- Specialty food items (dry goods, packaged snacks)
+
+4. EXCEPTIONS — WHEN FINAL SALE CAN BE RETURNED
+Return/refund IS allowed despite final sale if:
+- Item arrives damaged or defective (report within 48 hours with photo)
+- Wrong item was delivered
+- Item is materially not as described
+These three exceptions override the final sale designation. Full refund issued.
+
+5. CUSTOMER CONSENT
+Completing purchase of final sale item = explicit agreement to no-return condition.
+"I didn't notice the final sale tag" is not a valid return reason.
+
+6. GIFTING FINAL SALE ITEMS
+Non-returnable designation follows the item, not the purchaser.
+Gift recipients cannot return final sale items.
+
+7. PAYMENT DISPUTES ON FINAL SALE
+ShopEase will provide evidence of customer's final sale acceptance
+to the bank in case of a chargeback attempt.
+
+8. OPEN-BOX ITEMS
+Open-box items have a 7-day return window (not the same as final sale
+unless explicitly marked both).
+
+9. SUPPORT AGENT AUTHORITY
+Agents cannot override final sale policy except for the three defined exceptions.
+All other exceptions must be escalated to supervisor.
+```

@@ -1,0 +1,56 @@
+```
+DOCUMENT TITLE: Hygiene Products and Perishable Goods Policy
+SOURCE: ShopEase Internal Policy Manual
+SECTION: Hygiene & Perishables
+VERSION: 2024-Q1
+
+1. HYGIENE PRODUCTS — DEFINITION
+Includes: undergarments, swimwear, personal care items (razors, trimmers once used),
+opened skincare/cosmetics, oral care products once opened, medical-grade items.
+
+2. RETURN POLICY FOR HYGIENE PRODUCTS
+Non-returnable and non-refundable once packaging is opened or product used.
+Exceptions (full refund provided):
+- Delivered damaged or broken
+- Delivered with tampered/unsealed packaging
+- Materially different from description
+Photo evidence required within 48 hours.
+
+3. UNOPENED HYGIENE PRODUCTS
+May be returned within 7 days (not standard 30 days).
+Factory seal must be completely intact.
+
+4. PERISHABLE GOODS — DEFINITION
+Includes: fresh fruits/vegetables, dairy, fresh meat/seafood, baked goods,
+ready-to-eat meals, ice cream, fresh flowers.
+
+5. RETURN POLICY FOR PERISHABLES
+Non-returnable. Refund issued in these cases only:
+- Arrived spoiled or expired (report within 6 hours of delivery)
+- Wrong item delivered
+- Significantly underweight (beyond ±10% variance)
+- Packaging damaged compromising safety
+
+6. PERISHABLE REFUND PROCESS
+STRICT 6-HOUR DEADLINE — No exceptions after this window.
+Photo/video evidence required.
+- ShopEase Wallet: Refund within 2 hours of approval
+- Original payment method: 2-3 business days
+
+7. TEMPERATURE-SENSITIVE ITEMS
+Cold chain guaranteed only in cities with cold-chain fulfillment centers.
+If cold-chain failure reported (item arrived warm/melted): Full refund on evidence.
+
+8. PACKAGED FOOD (NON-PERISHABLE)
+Can be returned if delivered with less than 30 days to expiry.
+Cannot be returned if opened, even if taste is disliked.
+Can be returned if seal is tampered or packaging damaged.
+
+9. NO REPLACEMENT FOR PERISHABLES
+Refund is the only resolution for perishable disputes. No replacement shipments.
+
+10. HEALTH COMPLAINTS
+Allergic reactions: Escalated to legal/compliance team immediately.
+Customer advised to seek medical attention.
+Batch details provided for FSSAI reporting.
+```

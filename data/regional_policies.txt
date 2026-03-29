@@ -1,0 +1,47 @@
+```
+DOCUMENT TITLE: Regional Policy Variations
+SOURCE: ShopEase Internal Policy Manual
+SECTION: Regional Policies
+VERSION: 2024-Q1
+
+1. OVERVIEW
+Certain policies vary by region due to local laws and logistics.
+
+2. STATE-SPECIFIC RESTRICTIONS
+
+Jammu & Kashmir and Ladakh:
+- Standard shipping: 10-14 business days
+- No Cash on Delivery
+- No Express or Same-Day delivery
+- No return pickup; customer must self-ship returns
+
+Northeast States (Assam, Meghalaya, Nagaland, Manipur, Mizoram, Tripura,
+Arunachal Pradesh, Sikkim):
+- Shipping: 8-12 business days
+- COD available only in state capitals
+- Some electronics categories restricted
+
+Maharashtra:
+- Alcohol accessories cannot be sold or shipped
+- Tobacco requires age verification (18+)
+
+Kerala:
+- Perishables only shipped to Thiruvananthapuram and Kochi
+
+3. COD AVAILABILITY
+Available in: All Tier-1 and Tier-2 cities, most Tier-3 cities
+NOT available in: J&K/Ladakh, remote "No COD Zone" areas, orders above ₹10,000
+
+4. RETURN PICKUP AVAILABILITY
+NOT available in: J&K/Ladakh, some remote pin codes
+(Self-ship reimbursement up to ₹100 for unavailable areas)
+
+5. CONSUMER PROTECTION FORUMS
+- District Forum: Claims up to ₹1 crore
+- State Commission: ₹1 crore to ₹10 crore
+- National Commission: Above ₹10 crore
+
+6. LANGUAGE SUPPORT
+Hindi/English: All regions
+Tamil, Telugu, Kannada, Malayalam, Bengali, Marathi: Respective states
+```

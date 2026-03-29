@@ -1,0 +1,57 @@
+```
+DOCUMENT TITLE: Promotions, Coupons and Discount Policy
+SOURCE: ShopEase Internal Policy Manual
+SECTION: Promotions & Coupons
+VERSION: 2024-Q1
+
+1. TYPES OF PROMOTIONS
+- Coupon codes
+- Cashback offers (credited to ShopEase Wallet)
+- Bank offers (partner bank discounts)
+- Flash sale prices
+- Bundle deals
+
+2. COUPON CODE RULES
+- Only one coupon code per order
+- Coupons cannot be combined with other coupon codes
+- Coupons can combine with bank offers unless stated otherwise
+- Non-transferable and non-redeemable for cash
+- Expired coupons will not be honored
+
+3. COUPON APPLICABILITY
+- Some coupons are category-specific (e.g., Electronics Only)
+- Minimum order value may apply
+- Marketplace items may be excluded from ShopEase coupons
+
+4. CASHBACK TERMS
+- Credited to ShopEase Wallet within 7 days of delivery
+- Forfeited if order is returned or cancelled
+- Wallet credits expire 6 months from credit date
+- Cannot be withdrawn to bank account
+
+5. BANK OFFER TERMS
+- Tied to specific bank cards
+- Monthly discount caps apply (e.g., max ₹500/month per card)
+- Caps cannot be reset or appealed
+
+6. FLASH SALE RULES
+- Valid only during specified sale window
+- No price matching after sale ends
+
+7. REFERRAL PROGRAM
+- ₹100 wallet credit when referred friend places first order above ₹999
+- Not awarded if referred friend's order is cancelled or returned
+- Self-referral is not allowed
+
+8. LOYALTY POINTS
+- 1 point per ₹10 spent on eligible purchases
+- 100 points = ₹10 discount
+- Points expire 12 months from earning date
+
+9. PRICE MATCH POLICY
+ShopEase does not offer price matching against competitors.
+
+10. PROMOTION MISUSE
+ShopEase may cancel orders, disable coupons, and ban accounts
+involved in promotional abuse.
+```

@@ -1,0 +1,55 @@
+```
+DOCUMENT TITLE: Disputes Policy
+SOURCE: ShopEase Internal Policy Manual
+SECTION: Disputes
+VERSION: 2024-Q1
+
+1. REPORTING TIMEFRAMES
+- Damaged item: Within 48 hours of delivery
+- Wrong item received: Within 72 hours of delivery
+- Missing item: Within 48 hours of delivery
+- Order not delivered: Within 30 days of order placement
+Raise via "My Orders" → "Report an Issue"
+
+2. DAMAGED ITEM
+Photo/video evidence required.
+Review in 2-3 business days.
+Resolution: Full refund OR replacement (customer's choice).
+
+3. WRONG ITEM RECEIVED
+Photo of item received + shipping label required.
+ShopEase arranges free pickup of wrong item.
+Correct item dispatched within 2 business days of pickup.
+If out of stock: Full refund.
+
+4. MISSING ITEM IN PARTIAL DELIVERY
+Report within 48 hours.
+Resolution in 4-5 business days: missing item dispatched OR refund.
+
+5. ITEM NOT AS DESCRIBED
+Report within 7 days with photos and listing screenshot.
+If verified: Full refund, no return required in most cases.
+Minor color/shade differences do not qualify.
+
+6. MARKETPLACE SELLER DISPUTES
+ShopEase contacts seller (3-business-day window).
+If unresponsive: ShopEase covers refund under Buyer Protection.
+Buyer Protection covers up to ₹10,000 per transaction.
+
+7. DUPLICATE CHARGE DISPUTE
+Report via "Help" → "Payment Issues".
+Investigation within 1-2 business days.
+Duplicate charge reversed within 5-7 business days.
+
+8. ESCALATION PATH
+Step 1: Customer support chat/call
+Step 2: Grievance Officer portal (15-day response)
+Step 3: National Consumer Helpline (1800-11-4000)
+
+9. FRAUD CLAIMS
+False dispute claims result in permanent account ban and possible legal action.
+
+10. DISPUTE CLOSURE
+Closed when refund processed, replacement delivered, or customer confirms satisfaction.
+Closed disputes cannot be reopened unless new evidence provided within 7 days.
+```

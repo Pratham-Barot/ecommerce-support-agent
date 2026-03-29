@@ -1,0 +1,58 @@
+```
+DOCUMENT TITLE: Payment and Fraud Policy
+SOURCE: ShopEase Internal Policy Manual
+SECTION: Payment & Fraud
+VERSION: 2024-Q1
+
+1. ACCEPTED PAYMENT METHODS
+- Credit Cards (Visa, Mastercard, RuPay, Amex)
+- Debit Cards (all major banks)
+- UPI (Google Pay, PhonePe, Paytm, BHIM)
+- Net Banking
+- ShopEase Wallet
+- EMI (credit cards + select debit cards, orders above ₹3,000)
+- Cash on Delivery (up to ₹10,000)
+
+2. EMI POLICY
+- Available on orders above ₹3,000
+- No-cost EMI on select products
+- EMI orders cannot be cancelled after first EMI is deducted
+- Refunds on EMI orders go back to card; bank EMI cancellation is customer's responsibility
+
+3. PAYMENT FAILURE
+Amount not deducted if order fails.
+If amount deducted but order not placed: Auto-refund within 5-7 business days.
+
+4. SHOPEASE WALLET
+- Cannot be transferred to bank account
+- Maximum balance: ₹20,000
+- KYC required for transactions above ₹50,000/year
+
+5. CASH ON DELIVERY
+- Available up to ₹10,000 only
+- ₹30 COD handling fee (non-refundable)
+- Not available for digital items, subscriptions, or pre-orders
+
+6. FRAUD DETECTION
+Order may be held or cancelled if:
+- Same payment method across multiple accounts
+- Unusual bulk ordering patterns
+- Address and payment method mismatch
+- VPN/proxy usage detected at checkout
+
+7. CHARGEBACK POLICY
+Filing chargeback while also requesting a ShopEase refund = fraud.
+Fraudulent chargeback: Permanent account ban.
+
+8. ACCOUNT SECURITY
+ShopEase never asks for passwords, OTPs, or card details via phone/email.
+Sharing OTP with fraudster: ShopEase not liable.
+Unauthorized transactions must be reported within 24 hours.
+
+9. REFUND TIMELINES
+- Credit/Debit Card: 5-7 business days
+- UPI: 2-3 business days
+- Net Banking: 5-7 business days
+- ShopEase Wallet: Instant
+- COD: Via Wallet or NEFT (5-7 business days)
+```

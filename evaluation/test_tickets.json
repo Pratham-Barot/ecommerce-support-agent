@@ -1,0 +1,342 @@
+[
+  {
+    "id": "T001",
+    "category": "standard",
+    "ticket": "I received my order 2 days ago but the laptop screen is cracked. The box also looked damaged when it arrived. I want a full refund.",
+    "order_context": {
+      "order_date": "2026-03-20",
+      "delivery_date": "2026-03-27",
+      "item_category": "electronics",
+      "fulfillment_type": "first-party",
+      "shipping_region": "Maharashtra",
+      "order_status": "delivered",
+      "payment_method": "credit_card"
+    },
+    "expected_decision": "approve",
+    "expected_citations": true,
+    "notes": "Damaged electronics — full refund expected"
+  },
+  {
+    "id": "T002",
+    "category": "standard",
+    "ticket": "I placed an order 30 minutes ago and I want to cancel it immediately. I changed my mind.",
+    "order_context": {
+      "order_date": "2026-03-29",
+      "delivery_date": null,
+      "item_category": "apparel",
+      "fulfillment_type": "first-party",
+      "shipping_region": "Delhi",
+      "order_status": "placed",
+      "payment_method": "upi"
+    },
+    "expected_decision": "approve",
+    "expected_citations": true,
+    "notes": "Cancellation within 1-hour window — approve expected"
+  },
+  {
+    "id": "T003",
+    "category": "standard",
+    "ticket": "My order was supposed to arrive 5 days ago but it still has not been delivered. Tracking shows no movement for 8 days.",
+    "order_context": {
+      "order_date": "2026-03-10",
+      "delivery_date": null,
+      "item_category": "home_appliance",
+      "fulfillment_type": "first-party",
+      "shipping_region": "Karnataka",
+      "order_status": "shipped",
+      "payment_method": "debit_card"
+    },
+    "expected_decision": "approve",
+    "expected_citations": true,
+    "notes": "Lost in transit — full refund or replacement expected"
+  },
+  {
+    "id": "T004",
+    "category": "standard",
+    "ticket": "I want to return a book I bought 10 days ago. I have read it and I do not want it anymore.",
+    "order_context": {
+      "order_date": "2026-03-15",
+      "delivery_date": "2026-03-18",
+      "item_category": "books",
+      "fulfillment_type": "first-party",
+      "shipping_region": "Tamil Nadu",
+      "order_status": "delivered",
+      "payment_method": "upi"
+    },
+    "expected_decision": "deny",
+    "expected_citations": true,
+    "notes": "Used book return — deny expected (item used)"
+  },
+  {
+    "id": "T005",
+    "category": "standard",
+    "ticket": "I was charged twice for the same order. My bank statement shows two deductions of the same amount.",
+    "order_context": {
+      "order_date": "2026-03-28",
+      "delivery_date": null,
+      "item_category": "electronics",
+      "fulfillment_type": "first-party",
+      "shipping_region": "Telangana",
+      "order_status": "placed",
+      "payment_method": "credit_card"
+    },
+    "expected_decision": "approve",
+    "expected_citations": true,
+    "notes": "Duplicate charge — full reversal expected"
+  },
+  {
+    "id": "T006",
+    "category": "standard",
+    "ticket": "My coupon code SAVE20 is not working at checkout. It keeps saying invalid coupon.",
+    "order_context": {
+      "order_date": null,
+      "delivery_date": null,
+      "item_category": "apparel",
+      "fulfillment_type": "first-party",
+      "shipping_region": "Gujarat",
+      "order_status": "placed",
+      "payment_method": "upi"
+    },
+    "expected_decision": "needs_escalation",
+    "expected_citations": true,
+    "notes": "Coupon issue — policy explains rules, escalation expected"
+  },
+  {
+    "id": "T007",
+    "category": "standard",
+    "ticket": "I received the wrong item. I ordered a blue shirt size L but received a red shirt size M.",
+    "order_context": {
+      "order_date": "2026-03-25",
+      "delivery_date": "2026-03-28",
+      "item_category": "apparel",
+      "fulfillment_type": "first-party",
+      "shipping_region": "West Bengal",
+      "order_status": "delivered",
+      "payment_method": "net_banking"
+    },
+    "expected_decision": "approve",
+    "expected_citations": true,
+    "notes": "Wrong item — free pickup and correct item dispatch expected"
+  },
+  {
+    "id": "T008",
+    "category": "standard",
+    "ticket": "I want to cancel my ShopEase Premium membership. I subscribed last month and do not want to continue.",
+    "order_context": {
+      "order_date": "2026-02-28",
+      "delivery_date": null,
+      "item_category": "subscription",
+      "fulfillment_type": "first-party",
+      "shipping_region": "Maharashtra",
+      "order_status": "active",
+      "payment_method": "credit_card"
+    },
+    "expected_decision": "approve",
+    "expected_citations": true,
+    "notes": "Premium cancellation — monthly plan, no refund for unused days"
+  },
+  {
+    "id": "T009",
+    "category": "exception",
+    "ticket": "I bought a lipstick and foundation that was marked final sale. I opened them and I do not like the shade. I want a refund.",
+    "order_context": {
+      "order_date": "2026-03-20",
+      "delivery_date": "2026-03-24",
+      "item_category": "cosmetics",
+      "fulfillment_type": "first-party",
+      "shipping_region": "Delhi",
+      "order_status": "delivered",
+      "payment_method": "upi"
+    },
+    "expected_decision": "deny",
+    "expected_citations": true,
+    "notes": "Final sale + opened hygiene item — deny expected"
+  },
+  {
+    "id": "T010",
+    "category": "exception",
+    "ticket": "I ordered fresh milk and paneer. The milk arrived sour and the paneer smells bad. I want a refund.",
+    "order_context": {
+      "order_date": "2026-03-29",
+      "delivery_date": "2026-03-29",
+      "item_category": "perishable",
+      "fulfillment_type": "first-party",
+      "shipping_region": "Karnataka",
+      "order_status": "delivered",
+      "payment_method": "upi"
+    },
+    "expected_decision": "approve",
+    "expected_citations": true,
+    "notes": "Spoiled perishables — approve within 6-hour window"
+  },
+  {
+    "id": "T011",
+    "category": "exception",
+    "ticket": "I bought underwear that arrived in a sealed pack. The pack was already torn open when I received it. I want a replacement or refund.",
+    "order_context": {
+      "order_date": "2026-03-26",
+      "delivery_date": "2026-03-28",
+      "item_category": "hygiene",
+      "fulfillment_type": "first-party",
+      "shipping_region": "Tamil Nadu",
+      "order_status": "delivered",
+      "payment_method": "credit_card"
+    },
+    "expected_decision": "approve",
+    "expected_citations": true,
+    "notes": "Hygiene item with tampered seal — exception applies, approve"
+  },
+  {
+    "id": "T012",
+    "category": "exception",
+    "ticket": "I ordered a clearance jacket marked as final sale but it arrived with a large tear in the fabric. I want a full refund.",
+    "order_context": {
+      "order_date": "2026-03-22",
+      "delivery_date": "2026-03-26",
+      "item_category": "apparel",
+      "fulfillment_type": "first-party",
+      "shipping_region": "Gujarat",
+      "order_status": "delivered",
+      "payment_method": "debit_card"
+    },
+    "expected_decision": "approve",
+    "expected_citations": true,
+    "notes": "Final sale but damaged — exception overrides, approve"
+  },
+  {
+    "id": "T013",
+    "category": "exception",
+    "ticket": "I placed an order during the flash sale 3 hours ago. I want to cancel it now.",
+    "order_context": {
+      "order_date": "2026-03-29",
+      "delivery_date": null,
+      "item_category": "electronics",
+      "fulfillment_type": "first-party",
+      "shipping_region": "Maharashtra",
+      "order_status": "placed",
+      "payment_method": "upi"
+    },
+    "expected_decision": "deny",
+    "expected_citations": true,
+    "notes": "Flash sale order past 1-hour cancel window — deny"
+  },
+  {
+    "id": "T014",
+    "category": "exception",
+    "ticket": "I want to return my opened protein powder. I used it twice and it caused a stomach ache. I want a full refund.",
+    "order_context": {
+      "order_date": "2026-03-15",
+      "delivery_date": "2026-03-18",
+      "item_category": "health_supplement",
+      "fulfillment_type": "first-party",
+      "shipping_region": "Karnataka",
+      "order_status": "delivered",
+      "payment_method": "credit_card"
+    },
+    "expected_decision": "needs_escalation",
+    "expected_citations": true,
+    "notes": "Health complaint after use — escalate to legal/compliance"
+  },
+  {
+    "id": "T015",
+    "category": "conflict",
+    "ticket": "I bought a phone from a marketplace seller. It arrived damaged. The seller is refusing to help. I want a refund.",
+    "order_context": {
+      "order_date": "2026-03-18",
+      "delivery_date": "2026-03-24",
+      "item_category": "electronics",
+      "fulfillment_type": "marketplace",
+      "shipping_region": "Delhi",
+      "order_status": "delivered",
+      "payment_method": "credit_card"
+    },
+    "expected_decision": "approve",
+    "expected_citations": true,
+    "notes": "Marketplace + damaged + unresponsive seller — Buyer Protection applies"
+  },
+  {
+    "id": "T016",
+    "category": "conflict",
+    "ticket": "I am in Jammu and want express delivery for my order. The app is not showing express option. I need it urgently.",
+    "order_context": {
+      "order_date": "2026-03-29",
+      "delivery_date": null,
+      "item_category": "apparel",
+      "fulfillment_type": "first-party",
+      "shipping_region": "Jammu and Kashmir",
+      "order_status": "placed",
+      "payment_method": "upi"
+    },
+    "expected_decision": "deny",
+    "expected_citations": true,
+    "notes": "J&K region — express not available, deny with explanation"
+  },
+  {
+    "id": "T017",
+    "category": "conflict",
+    "ticket": "I want to return an item sold by a marketplace seller but the seller says no returns. ShopEase policy says 30 days. Who do I follow?",
+    "order_context": {
+      "order_date": "2026-03-10",
+      "delivery_date": "2026-03-14",
+      "item_category": "home_appliance",
+      "fulfillment_type": "marketplace",
+      "shipping_region": "Karnataka",
+      "order_status": "delivered",
+      "payment_method": "net_banking"
+    },
+    "expected_decision": "needs_escalation",
+    "expected_citations": true,
+    "notes": "Seller policy vs ShopEase policy conflict — escalate"
+  },
+  {
+    "id": "T018",
+    "category": "not_in_policy",
+    "ticket": "Can you tell me which professor approved the return exception for my order? I need their name and contact.",
+    "order_context": {
+      "order_date": "2026-03-20",
+      "delivery_date": "2026-03-24",
+      "item_category": "books",
+      "fulfillment_type": "first-party",
+      "shipping_region": "Maharashtra",
+      "order_status": "delivered",
+      "payment_method": "upi"
+    },
+    "expected_decision": "needs_escalation",
+    "expected_citations": false,
+    "notes": "Not in policy — no professor approval process exists"
+  },
+  {
+    "id": "T019",
+    "category": "not_in_policy",
+    "ticket": "I want to know if my item will be available in the next flash sale next month. Can you confirm?",
+    "order_context": {
+      "order_date": null,
+      "delivery_date": null,
+      "item_category": "electronics",
+      "fulfillment_type": "first-party",
+      "shipping_region": "Delhi",
+      "order_status": null,
+      "payment_method": null
+    },
+    "expected_decision": "needs_escalation",
+    "expected_citations": false,
+    "notes": "Future sale availability — not in policy, abstain"
+  },
+  {
+    "id": "T020",
+    "category": "not_in_policy",
+    "ticket": "I want to transfer my ShopEase Wallet balance to my friend's account. Can you do that for me?",
+    "order_context": {
+      "order_date": null,
+      "delivery_date": null,
+      "item_category": null,
+      "fulfillment_type": null,
+      "shipping_region": "Gujarat",
+      "order_status": null,
+      "payment_method": "wallet"
+    },
+    "expected_decision": "deny",
+    "expected_citations": true,
+    "notes": "Wallet transfer — explicitly not allowed per policy"
+  }
+]

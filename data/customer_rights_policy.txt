@@ -1,0 +1,46 @@
+```
+DOCUMENT TITLE: Customer Rights and Grievance Redressal Policy
+SOURCE: ShopEase Internal Policy Manual
+SECTION: Customer Rights
+VERSION: 2024-Q1
+
+1. CUSTOMER RIGHTS
+Under Consumer Protection Act, 2019, customers have the right to:
+- Be informed about products, pricing, and policies before purchase
+- Safe and defect-free products
+- Fair redressal within stipulated timeframes
+- Protection from unfair trade practices
+- Data privacy as per applicable laws
+
+2. COMPLAINT RESOLUTION TIMELINES
+- Standard complaint: Acknowledged within 24 hours; resolved within 5-7 business days
+- Escalated complaint: Resolved within 15 business days
+- Grievance Officer: Written response within 15 days
+- Legal notice: Routed to legal team; response within 30 days
+
+3. CUSTOMER SUPPORT CHANNELS
+- In-App Chat: 24/7 (average under 5 minutes)
+- Phone: Mon-Sat, 9 AM to 9 PM IST
+- Email: support@shopease.in (24-hour response)
+
+4. GRIEVANCE OFFICER
+Email: grievance@shopease.in
+Response: Within 15 days of receipt.
+
+5. PRIVACY AND DATA PROTECTION
+Customer data is not sold to third parties.
+Data deletion requests processed within 30 days (email: privacy@shopease.in).
+
+6. UNFAIR TRADE PRACTICES (PROHIBITED)
+- False advertising or misleading descriptions
+- Hidden charges not disclosed at checkout
+- Manipulated reviews or ratings
+
+7. ACCOUNT TERMINATION BY SHOPEASE
+Grounds: Fraud, policy abuse, harassment of support staff, false disputes.
+7-day notice given (except in fraud cases — immediate suspension).
+
+8. LIMITATIONS OF LIABILITY
+Maximum liability = total value of order in question.
+ShopEase not liable for indirect damages, loss of data, or third-party actions.
+```

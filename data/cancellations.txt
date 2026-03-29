@@ -1,0 +1,44 @@
+```
+DOCUMENT TITLE: Order Cancellation Policy
+SOURCE: ShopEase Internal Policy Manual
+SECTION: Cancellations
+VERSION: 2024-Q1
+
+1. CANCELLATION WINDOW
+Customers may cancel an order free of charge within 1 hour of placing it,
+provided it has not yet been picked up by the courier.
+
+2. HOW TO CANCEL
+- Go to "My Orders" in your ShopEase account
+- Select the order → Click "Cancel Order"
+- Select a reason → Confirmation email sent within 15 minutes
+
+3. CANCELLATION AFTER SHIPMENT
+Once shipped (tracking number assigned), the order cannot be cancelled.
+Customer must wait for delivery and then initiate a return.
+
+4. CANCELLATION REFUND TIMELINE
+- Cancelled within 1-hour window: Full refund in 2-3 business days
+- Cancelled after payment but before shipment: Full refund in 3-5 business days
+
+5. PARTIAL ORDER CANCELLATION
+Individual items in a multi-item order can be cancelled if not yet shipped.
+
+6. SELLER-INITIATED CANCELLATIONS
+If a marketplace seller cancels due to stock unavailability:
+- Full refund within 3-5 business days
+- ShopEase compensation voucher worth 10% of item value
+
+7. SUBSCRIPTION CANCELLATION
+Cancel recurring orders at least 24 hours before next scheduled dispatch.
+
+8. PRE-ORDER CANCELLATION
+Pre-orders may be cancelled any time before the item ships. Full refund guaranteed.
+
+9. FLASH SALE ORDERS
+Can be cancelled within standard 1-hour window only.
+After that, treated as final (though returns may still apply).
+
+10. CANCELLATION ABUSE
+More than 5 cancellations in 30 days may result in account review and restriction.
+```

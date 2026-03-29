@@ -1,0 +1,57 @@
+```
+DOCUMENT TITLE: Marketplace Seller Policy
+SOURCE: ShopEase Internal Policy Manual
+SECTION: Marketplace & Third-Party Sellers
+VERSION: 2024-Q1
+
+1. WHAT IS A MARKETPLACE SELLER?
+Third-party sellers listing products on ShopEase.
+Clearly marked "Sold by [Seller Name]" on the product page and invoice.
+
+2. FIRST-PARTY vs MARKETPLACE
+First-party: Sold/fulfilled by ShopEase. All standard policies apply.
+Marketplace: Sold by third party. Seller policies may differ.
+ShopEase Buyer Protection applies as safety net for both.
+
+3. SELLER RETURN POLICIES
+Each seller sets their own return window (minimum 7 days).
+If no policy displayed: ShopEase's standard 30-day policy applies.
+Sellers cannot set return window shorter than 7 days.
+
+4. MARKETPLACE REFUND PROCESS
+Refund after approved return: 5-7 business days.
+If seller unresponsive for 3 business days: ShopEase steps in under Buyer Protection.
+Refund excludes seller shipping charges unless return is seller's fault.
+
+5. SHOPEASE BUYER PROTECTION
+Covers when:
+- Item significantly not as described
+- Item is damaged or defective
+- Item not delivered 10+ business days beyond estimate
+- Seller unresponsive for 3+ business days
+Coverage limit: ₹10,000 per transaction.
+
+6. NOT COVERED BY BUYER PROTECTION
+- Buyer's remorse
+- Items where customer already left positive review
+- Digital goods and services
+- Vehicle parts above ₹5,000
+
+7. MARKETPLACE SHIPPING
+- Sellers use own couriers or ShopEase network
+- Express and Same-Day NOT available for marketplace items
+- Tracking provided for items shipped via ShopEase network
+
+8. PROHIBITED SELLER PRACTICES
+- Counterfeit or replica products
+- Misrepresenting item descriptions
+- Off-platform payments
+Violations: Immediate suspension and possible legal action.
+
+9. DISPUTE ESCALATION
+Step 1: Contact seller via ShopEase messaging (48-hour expected response)
+Step 2: Raise dispute via "Report Issue" → "Marketplace Dispute"
+Step 3: ShopEase mediates within 3 business days
+Step 4: Buyer Protection team if unresolved
+Step 5: Grievance Officer for disputes above ₹10,000
+```
